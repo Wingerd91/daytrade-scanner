@@ -1,5 +1,5 @@
 {
-  "gemaakt": "2026-11-29T06:16:50",
+  "gemaakt": "2026-12-06T06:16:42",
   "na_kosten": true,
   "kosten_per_kant": {
     "aandeel": 0.0005,
@@ -7,16 +7,16 @@
   },
   "instellingen": {
     "aandeel": {
-      "actief": false,
+      "actief": true,
       "min_stop_atr": 1.0,
-      "trend_filter": false,
-      "breakeven_r": 0.0,
+      "trend_filter": true,
+      "breakeven_r": 1.0,
       "active_hours": null,
       "max_cost_r": 0.25,
-      "R_train": -0.11398991816141847,
-      "R_test": 0.08690997539603498,
-      "n_train": 159,
-      "n_test": 129
+      "R_train": 0.006995296986476625,
+      "R_test": 0.09987414307510208,
+      "n_train": 86,
+      "n_test": 59
     },
     "crypto": {
       "actief": false
@@ -24,76 +24,71 @@
   },
   "stats": {
     "aandeel|Breakdown low gisteren|short": {
-      "n": 20,
-      "winrate": 0.55,
-      "avg_r": 0.7912664610697668
-    },
-    "aandeel|Breakout high gisteren|long": {
-      "n": 5,
-      "winrate": 0.0,
-      "avg_r": -1.0739550351476885
+      "n": 11,
+      "winrate": 0.45454545454545453,
+      "avg_r": 0.6503395239946409
     },
     "aandeel|ORB|long": {
-      "n": 28,
-      "winrate": 0.25,
-      "avg_r": 0.07512584241151476
+      "n": 9,
+      "winrate": 0.3333333333333333,
+      "avg_r": 0.014867518244129253
     },
     "aandeel|ORB|short": {
-      "n": 36,
-      "winrate": 0.3333333333333333,
-      "avg_r": 0.4242034412895161
+      "n": 26,
+      "winrate": 0.3076923076923077,
+      "avg_r": 0.3905165358349351
     },
     "aandeel|VWAP-afwijzing|short": {
-      "n": 106,
-      "winrate": 0.2169811320754717,
-      "avg_r": -0.11487079557428467
+      "n": 71,
+      "winrate": 0.16901408450704225,
+      "avg_r": -0.1040063229788467
     },
     "aandeel|VWAP-pullback|long": {
-      "n": 93,
-      "winrate": 0.20430107526881722,
-      "avg_r": -0.2426570682828466
+      "n": 28,
+      "winrate": 0.21428571428571427,
+      "avg_r": -0.12722690878858567
     }
   },
   "swing_stats": {
     "aandeel|Boven EMA Ribbon (dag)": {
-      "n": 4011,
-      "winrate": 0.4021441037147843,
-      "avg_r": 0.17048767700987125,
-      "avg_r3": 0.2800388820551597,
-      "winrate3": 0.3261032161555722,
+      "n": 4010,
+      "winrate": 0.400997506234414,
+      "avg_r": 0.1671425711471844,
+      "avg_r3": 0.27547598758638087,
+      "winrate3": 0.3249376558603491,
       "dagen": 4.0,
-      "n_test": 1206,
-      "avg_r_test": 0.08008882555050977
+      "n_test": 1203,
+      "avg_r_test": 0.07565795600765081
     },
     "aandeel|WaveTrend-omslag in oversold (week)": {
       "n": 198,
       "winrate": 0.37373737373737376,
-      "avg_r": 0.20627952822137705,
-      "avg_r3": 0.3133485814002816,
+      "avg_r": 0.2062794041952017,
+      "avg_r3": 0.31334847397577315,
       "winrate3": 0.2828282828282828,
       "dagen": 15.0,
       "n_test": 60,
-      "avg_r_test": 0.4953566677901268
+      "avg_r_test": 0.4953566006072399
     },
     "crypto|Boven EMA Ribbon (dag)": {
-      "n": 1141,
-      "winrate": 0.3312883435582822,
-      "avg_r": -0.11777515245323242,
-      "avg_r3": -0.1474990788336005,
-      "winrate3": 0.24101665205959685,
+      "n": 1568,
+      "winrate": 0.31441326530612246,
+      "avg_r": -0.19035543386778453,
+      "avg_r3": -0.16427284458207023,
+      "winrate3": 0.2423469387755102,
       "dagen": 3.0,
-      "n_test": 345,
-      "avg_r_test": 0.08872923674333594
+      "n_test": 471,
+      "avg_r_test": -0.17601588694624432
     },
     "crypto|WaveTrend-omslag in oversold (week)": {
-      "n": 63,
-      "winrate": 0.42857142857142855,
-      "avg_r": 0.2545258457917947,
-      "avg_r3": 0.133616090725851,
-      "winrate3": 0.2857142857142857,
-      "dagen": 17.0,
-      "n_test": 27,
-      "avg_r_test": 0.5571790314586941
+      "n": 87,
+      "winrate": 0.4827586206896552,
+      "avg_r": 0.4578992225103388,
+      "avg_r3": 0.49646457229017255,
+      "winrate3": 0.367816091954023,
+      "dagen": 22.0,
+      "n_test": 29,
+      "avg_r_test": 1.0638851228674595
     }
   }
 }
